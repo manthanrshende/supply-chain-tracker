@@ -1,0 +1,7 @@
+[
+  {"id": "ORD001", "product_id": "P001", "product_name": "Basmati Rice (5kg)", "type": "inbound", "quantity": 50, "status": "delivered", "supplier_id": "S001", "date": "2025-05-01", "notes": "Regular restock"},
+  {"id": "ORD002", "product_id": "P002", "product_name": "Sunflower Oil (1L)", "type": "outbound", "quantity": 20, "status": "dispatched", "supplier_id": null, "date": "2025-05-02", "notes": "Customer order #4421"},
+  {"id": "ORD003", "product_id": "P003", "product_name": "Toor Dal (1kg)", "type": "inbound", "quantity": 30, "status": "pending", "supplier_id": "S001", "date": "2025-05-04", "notes": "Low stock reorder"},
+  {"id": "ORD004", "product_id": "P005", "product_name": "Bisleri Water (1L)", "type": "inbound", "quantity": 40, "status": "pending", "supplier_id": "S004", "date": "2025-05-05", "notes": "Critical restock"},
+  {"id": "ORD005", "product_id": "P006", "product_name": "Maggi Noodles (70g)", "type": "outbound", "quantity": 60, "status": "processing", "supplier_id": null, "date": "2025-05-06", "notes": "Bulk order"}
+]

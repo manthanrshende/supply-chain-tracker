@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ALTBB719F",
+    "product_id": "P003",
+    "product_name": "Toor Dal (1kg)",
+    "message": "Low stock: 15 packets remaining (reorder at 25)",
+    "severity": "warning",
+    "status": "active",
+    "created_at": "2026-05-07 02:34"
+  },
+  {
+    "id": "ALT38D9CD",
+    "product_id": "P005",
+    "product_name": "Bisleri Water (1L)",
+    "message": "Low stock: 8 cases remaining (reorder at 20)",
+    "severity": "warning",
+    "status": "active",
+    "created_at": "2026-05-07 02:34"
+  },
+  {
+    "id": "ALTAE8179",
+    "product_id": "P008",
+    "product_name": "Surf Excel (1kg)",
+    "message": "Low stock: 12 packs remaining (reorder at 20)",
+    "severity": "warning",
+    "status": "active",
+    "created_at": "2026-05-07 02:34"
+  },
+  {
+    "id": "ALT706C4A",
+    "product_id": "P64C238",
+    "product_name": "Test Product",
+    "message": "Low stock: 5 pcs remaining (reorder at 10)",
+    "severity": "warning",
+    "status": "active",
+    "created_at": "2026-05-07 02:34"
+  }
+]

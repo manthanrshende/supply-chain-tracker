@@ -1,0 +1,101 @@
+[
+  {
+    "id": "P001",
+    "name": "Basmati Rice (5kg)",
+    "category": "Grains",
+    "quantity": 120,
+    "unit": "bags",
+    "reorder_level": 20,
+    "price": 320.0,
+    "supplier_id": "S001",
+    "location": "Rack A1"
+  },
+  {
+    "id": "P002",
+    "name": "Sunflower Oil (1L)",
+    "category": "Oils",
+    "quantity": 85,
+    "unit": "bottles",
+    "reorder_level": 30,
+    "price": 145.0,
+    "supplier_id": "S002",
+    "location": "Rack B2"
+  },
+  {
+    "id": "P003",
+    "name": "Toor Dal (1kg)",
+    "category": "Pulses",
+    "quantity": 15,
+    "unit": "packets",
+    "reorder_level": 25,
+    "price": 115.0,
+    "supplier_id": "S001",
+    "location": "Rack A2"
+  },
+  {
+    "id": "P004",
+    "name": "Amul Butter (500g)",
+    "category": "Dairy",
+    "quantity": 40,
+    "unit": "packs",
+    "reorder_level": 15,
+    "price": 250.0,
+    "supplier_id": "S003",
+    "location": "Cold Storage 1"
+  },
+  {
+    "id": "P005",
+    "name": "Bisleri Water (1L)",
+    "category": "Beverages",
+    "quantity": 8,
+    "unit": "cases",
+    "reorder_level": 20,
+    "price": 20.0,
+    "supplier_id": "S004",
+    "location": "Rack C1"
+  },
+  {
+    "id": "P006",
+    "name": "Maggi Noodles (70g)",
+    "category": "Instant Food",
+    "quantity": 200,
+    "unit": "packets",
+    "reorder_level": 50,
+    "price": 15.0,
+    "supplier_id": "S002",
+    "location": "Rack B1"
+  },
+  {
+    "id": "P007",
+    "name": "Colgate Toothpaste",
+    "category": "Personal Care",
+    "quantity": 60,
+    "unit": "tubes",
+    "reorder_level": 20,
+    "price": 99.0,
+    "supplier_id": "S005",
+    "location": "Rack D1"
+  },
+  {
+    "id": "P008",
+    "name": "Surf Excel (1kg)",
+    "category": "Cleaning",
+    "quantity": 12,
+    "unit": "packs",
+    "reorder_level": 20,
+    "price": 175.0,
+    "supplier_id": "S005",
+    "location": "Rack D2"
+  },
+  {
+    "category": "Test",
+    "location": "Rack Z",
+    "name": "Test Product",
+    "price": 50.0,
+    "quantity": 5,
+    "reorder_level": 10,
+    "supplier_id": "S001",
+    "unit": "pcs",
+    "id": "P64C238"
+  }
+]
